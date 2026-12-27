@@ -13,8 +13,12 @@ htmlcov/
 
 # Secrets & local config
 .env
+.env.*
+!.env.example
 *.pem
 *.key
+*.p12
+*.pfx
 
 # Runtime data & uploads (never commit uploaded docs or local DB)
 data/uploads/*
