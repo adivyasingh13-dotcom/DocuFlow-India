@@ -116,7 +116,12 @@ def _load_eval_json(filename: str) -> dict[str, Any] | None:
     path = settings.results_dir / filename
     if path.exists():
         try:
-            return json.loads(path.read_text(encoding="utf-8"))
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if filename == "results.json":
+                rname = str(data.get("reader_name", "")).lower()
+                if data.get("benchmark_type") != "PATRAM_END_TO_END" or "mock" in rname or "oracle" in rname:
+                    return None
+            return data
         except Exception:
             return None
     return None

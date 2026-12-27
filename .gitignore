@@ -23,9 +23,9 @@ data/*.db
 data/*.sqlite*
 
 # Model weights (NEVER commit Patram weights)
-models/
-weights/
-Patram1.5-7B/
+/models/
+/weights/
+/Patram1.5-7B/
 *.safetensors
 *.bin
 *.pt

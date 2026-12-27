@@ -77,15 +77,21 @@ def main() -> None:
     git_commit = get_git_commit_hash()
 
     reader = build_reader(reader_type=args.reader, settings=settings, allow_mock=False)
-    if reader.is_mock:
-        print("ERROR: Refusing to execute evaluation with a mock reader.", file=sys.stderr)
+    r_low = reader.reader_name.lower()
+    if reader.is_mock or "mock" in r_low or "oracle" in r_low:
+        print(
+            f"ERROR: Refusing to execute official evaluation with reader '{reader.reader_name}'.",
+            file=sys.stderr,
+        )
         sys.exit(2)
 
+    ref_date = date(2026, 12, 27)
     print("=== DocuFlow India Official Evaluation ===")
     print(f"Reader Name    : {reader.reader_name}")
     print(f"Model Name     : {reader.model_name}")
     print(f"Prompt Version : {prompt_version}")
     print(f"Git Commit     : {git_commit}")
+    print(f"Reference Date : {ref_date.isoformat()}")
     print(f"Split          : {args.split}")
     print("==========================================")
 
@@ -102,7 +108,6 @@ def main() -> None:
     # Track approved invoices in-memory during eval to mirror R9 duplicate detection
     approved_seen: dict[tuple[str, str], str] = {}
     eval_records: list[dict[str, Any]] = []
-    ref_date = date(2026, 12, 27)
 
     for idx, row in enumerate(rows, start=1):
         img_path = dataset_dir / row["image_path"]

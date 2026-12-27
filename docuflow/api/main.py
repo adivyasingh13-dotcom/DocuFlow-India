@@ -302,7 +302,10 @@ def get_latest_evaluation() -> dict[str, Any]:
         "validation_engine_stress_test": None,
     }
     if official_path.exists():
-        out["official_patram_eval"] = json.loads(official_path.read_text(encoding="utf-8"))
+        cand = json.loads(official_path.read_text(encoding="utf-8"))
+        rname = str(cand.get("reader_name", "")).lower()
+        if cand.get("benchmark_type") == "PATRAM_END_TO_END" and "mock" not in rname and "oracle" not in rname:
+            out["official_patram_eval"] = cand
     if stress_path.exists():
         out["validation_engine_stress_test"] = json.loads(stress_path.read_text(encoding="utf-8"))
     return out
