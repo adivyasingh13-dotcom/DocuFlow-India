@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets & local config
+.env
+*.pem
+*.key
+
+# Runtime data & uploads (never commit uploaded docs or local DB)
+data/uploads/*
+!data/uploads/.gitkeep
+data/*.db
+data/*.sqlite*
+
+# Model weights (NEVER commit Patram weights)
+models/
+weights/
+Patram1.5-7B/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Generated synthetic data images (reproducible via seed; manifest tracked)
+synth/generated/dev/images/
+synth/generated/test/images/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

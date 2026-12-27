@@ -1,0 +1,6035 @@
+[
+  {
+    "po_number": "PO-2026-0001",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-10-01",
+    "currency": "INR",
+    "subtotal": 1389550.65,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 370649.03,
+    "total": 1760199.68,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 4.0,
+        "unit_price": 4449.03,
+        "taxable_value": 17796.12,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 4982.91
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 30.0,
+        "unit_price": 6111.15,
+        "taxable_value": 183334.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 33000.21
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 17.0,
+        "unit_price": 5455.75,
+        "taxable_value": 92747.75,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 25969.37
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 2.0,
+        "unit_price": 199.33,
+        "taxable_value": 398.66,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 19.93
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 34.0,
+        "unit_price": 32213.93,
+        "taxable_value": 1095273.62,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 306676.61
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0002",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-09-07",
+    "currency": "INR",
+    "subtotal": 1146063.6,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 241665.42,
+    "total": 1387729.02,
+    "line_items": [
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 9.0,
+        "unit_price": 2128.33,
+        "taxable_value": 19154.97,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3447.89
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 13.0,
+        "unit_price": 163.85,
+        "taxable_value": 2130.05,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 106.5
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 18.0,
+        "unit_price": 2850.25,
+        "taxable_value": 51304.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9234.81
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 21.0,
+        "unit_price": 254.35,
+        "taxable_value": 5341.35,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 640.96
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 31.0,
+        "unit_price": 5000.6,
+        "taxable_value": 155018.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 27903.35
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 32.0,
+        "unit_price": 12770.91,
+        "taxable_value": 408669.12,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 73560.44
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 20.0,
+        "unit_price": 193.39,
+        "taxable_value": 3867.8,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 193.39
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 13.0,
+        "unit_price": 31320.81,
+        "taxable_value": 407170.53,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 114007.75
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 40.0,
+        "unit_price": 705.9,
+        "taxable_value": 28236.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 3388.32
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 4.0,
+        "unit_price": 601.66,
+        "taxable_value": 2406.64,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 288.8
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 30.0,
+        "unit_price": 707.75,
+        "taxable_value": 21232.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2547.9
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 6.0,
+        "unit_price": 5141.58,
+        "taxable_value": 30849.48,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5552.91
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 28.0,
+        "unit_price": 145.67,
+        "taxable_value": 4078.76,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 11.0,
+        "unit_price": 600.3,
+        "taxable_value": 6603.3,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 792.4
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0004",
+    "supplier_name": "Rajputana Furniture Works (राजपूताना फर्नीचर)",
+    "supplier_gstin": "08AABCR9900V1ZI",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-10-14",
+    "currency": "INR",
+    "subtotal": 2294049.19,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 535328.75,
+    "total": 2829377.94,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 36.0,
+        "unit_price": 237.23,
+        "taxable_value": 8540.28,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1024.83
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 36.0,
+        "unit_price": 3583.2,
+        "taxable_value": 128995.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 23219.14
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 12.0,
+        "unit_price": 5519.81,
+        "taxable_value": 66237.72,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 18546.56
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 7.0,
+        "unit_price": 1839.35,
+        "taxable_value": 12875.45,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 2317.58
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 34.0,
+        "unit_price": 32344.67,
+        "taxable_value": 1099718.78,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 307921.26
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 31.0,
+        "unit_price": 7461.04,
+        "taxable_value": 231292.24,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 41632.6
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 30.0,
+        "unit_price": 11995.19,
+        "taxable_value": 359855.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 64774.03
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 15.0,
+        "unit_price": 3543.75,
+        "taxable_value": 53156.25,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9568.12
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 8.0,
+        "unit_price": 160.72,
+        "taxable_value": 1285.76,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 13.0,
+        "unit_price": 581.63,
+        "taxable_value": 7561.19,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 378.06
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 14.0,
+        "unit_price": 5379.33,
+        "taxable_value": 75310.62,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 21086.97
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 34.0,
+        "unit_price": 7330.0,
+        "taxable_value": 249220.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 44859.6
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0005",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "32AABCM5566R1ZY",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-09-12",
+    "currency": "INR",
+    "subtotal": 1178392.13,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 224909.43,
+    "total": 1403301.56,
+    "line_items": [
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 15.0,
+        "unit_price": 193.7,
+        "taxable_value": 2905.5,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 145.28
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 10.0,
+        "unit_price": 5562.99,
+        "taxable_value": 55629.9,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10013.38
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 35.0,
+        "unit_price": 11162.2,
+        "taxable_value": 390677.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 70321.86
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 40.0,
+        "unit_price": 9246.58,
+        "taxable_value": 369863.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 66575.38
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 40.0,
+        "unit_price": 44.58,
+        "taxable_value": 1783.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 213.98
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 4.0,
+        "unit_price": 5435.97,
+        "taxable_value": 21743.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3913.9
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 4.0,
+        "unit_price": 2179.92,
+        "taxable_value": 8719.68,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1569.54
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 5.0,
+        "unit_price": 4488.48,
+        "taxable_value": 22442.4,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 6283.87
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 7.0,
+        "unit_price": 8486.45,
+        "taxable_value": 59405.15,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10692.93
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 16.0,
+        "unit_price": 3376.2,
+        "taxable_value": 54019.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9723.46
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 25.0,
+        "unit_price": 3010.78,
+        "taxable_value": 75269.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13548.51
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 3.0,
+        "unit_price": 37984.93,
+        "taxable_value": 113954.79,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 31907.34
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 13.0,
+        "unit_price": 152.21,
+        "taxable_value": 1978.73,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0007",
+    "supplier_name": "Narmada Electricals & Cables LLP",
+    "supplier_gstin": "24AABFN9012H1ZK",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-07-01",
+    "currency": "INR",
+    "subtotal": 687018.97,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 139626.92,
+    "total": 826645.89,
+    "line_items": [
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 13.0,
+        "unit_price": 7280.28,
+        "taxable_value": 94643.64,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17035.86
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 20.0,
+        "unit_price": 228.27,
+        "taxable_value": 4565.4,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 547.85
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 33.0,
+        "unit_price": 167.39,
+        "taxable_value": 5523.87,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 37.0,
+        "unit_price": 4827.18,
+        "taxable_value": 178605.66,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 50009.58
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 19.0,
+        "unit_price": 3499.34,
+        "taxable_value": 66487.46,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11967.74
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 11.0,
+        "unit_price": 11118.99,
+        "taxable_value": 122308.89,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22015.6
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 15.0,
+        "unit_price": 3320.71,
+        "taxable_value": 49810.65,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8965.92
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 19.0,
+        "unit_price": 49.19,
+        "taxable_value": 934.61,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 112.15
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 11.0,
+        "unit_price": 6151.59,
+        "taxable_value": 67667.49,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12180.15
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 12.0,
+        "unit_price": 2038.86,
+        "taxable_value": 24466.32,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4403.94
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 12.0,
+        "unit_price": 2776.3,
+        "taxable_value": 33315.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5996.81
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 13.0,
+        "unit_price": 734.31,
+        "taxable_value": 9546.03,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1145.52
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 15.0,
+        "unit_price": 1942.89,
+        "taxable_value": 29143.35,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5245.8
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0010",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-06-28",
+    "currency": "INR",
+    "subtotal": 264993.75,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 44498.58,
+    "total": 309492.33,
+    "line_items": [
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 20.0,
+        "unit_price": 1880.7,
+        "taxable_value": 37614.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6770.52
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 40.0,
+        "unit_price": 150.76,
+        "taxable_value": 6030.4,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 1.0,
+        "unit_price": 1932.36,
+        "taxable_value": 1932.36,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 347.82
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 28.0,
+        "unit_price": 569.01,
+        "taxable_value": 15932.28,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 796.61
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 3.0,
+        "unit_price": 242.33,
+        "taxable_value": 726.99,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 87.24
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 9216.26,
+        "taxable_value": 202757.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 36496.39
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0011",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-24",
+    "currency": "INR",
+    "subtotal": 1642407.14,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 367582.55,
+    "total": 2009989.69,
+    "line_items": [
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 15.0,
+        "unit_price": 43.7,
+        "taxable_value": 655.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 78.66
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 33.0,
+        "unit_price": 3423.31,
+        "taxable_value": 112969.23,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20334.46
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 18.0,
+        "unit_price": 34099.12,
+        "taxable_value": 613784.16,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 171859.56
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 8.0,
+        "unit_price": 2756.61,
+        "taxable_value": 22052.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3969.52
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 13.0,
+        "unit_price": 8849.92,
+        "taxable_value": 115048.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20708.81
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 23.0,
+        "unit_price": 5458.09,
+        "taxable_value": 125536.07,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 35150.1
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 15.0,
+        "unit_price": 259.2,
+        "taxable_value": 3888.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 466.56
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 10202.72,
+        "taxable_value": 224459.84,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 40402.77
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 8.0,
+        "unit_price": 7260.89,
+        "taxable_value": 58087.12,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10455.68
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 9.0,
+        "unit_price": 184.21,
+        "taxable_value": 1657.89,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 82.89
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 37.0,
+        "unit_price": 673.25,
+        "taxable_value": 24910.25,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2989.23
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 37.0,
+        "unit_price": 4860.98,
+        "taxable_value": 179856.26,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 32374.13
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 8.0,
+        "unit_price": 5901.66,
+        "taxable_value": 47213.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8498.39
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 14.0,
+        "unit_price": 8020.55,
+        "taxable_value": 112287.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20211.79
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0012",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-09-24",
+    "currency": "INR",
+    "subtotal": 744509.56,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 147637.71,
+    "total": 892147.27,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 27.0,
+        "unit_price": 5052.79,
+        "taxable_value": 136425.33,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 38199.09
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 1.0,
+        "unit_price": 275.8,
+        "taxable_value": 275.8,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 33.1
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 40.0,
+        "unit_price": 12352.74,
+        "taxable_value": 494109.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 88939.73
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 21.0,
+        "unit_price": 5414.23,
+        "taxable_value": 113698.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20465.79
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0014",
+    "supplier_name": "Rajputana Furniture Works (राजपूताना फर्नीचर)",
+    "supplier_gstin": "08AABCR9900V1ZI",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-09-23",
+    "currency": "INR",
+    "subtotal": 194120.63,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 34941.71,
+    "total": 229062.34,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 23.0,
+        "unit_price": 5721.56,
+        "taxable_value": 131595.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 23687.26
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 5.0,
+        "unit_price": 12504.95,
+        "taxable_value": 62524.75,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11254.45
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0015",
+    "supplier_name": "Narmada Electricals & Cables LLP",
+    "supplier_gstin": "24AABFN9012H1ZK",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-08-16",
+    "currency": "INR",
+    "subtotal": 1406894.46,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 324031.91,
+    "total": 1730926.37,
+    "line_items": [
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 32.0,
+        "unit_price": 3425.65,
+        "taxable_value": 109620.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19731.74
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 27.0,
+        "unit_price": 186.59,
+        "taxable_value": 5037.93,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 251.9
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 15.0,
+        "unit_price": 9643.94,
+        "taxable_value": 144659.1,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 26038.64
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 33.0,
+        "unit_price": 578.14,
+        "taxable_value": 19078.62,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 953.93
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 25.0,
+        "unit_price": 31647.27,
+        "taxable_value": 791181.75,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 221530.89
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 14.0,
+        "unit_price": 2121.92,
+        "taxable_value": 29706.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5347.24
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 26.0,
+        "unit_price": 6528.73,
+        "taxable_value": 169746.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 30554.46
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 39.0,
+        "unit_price": 501.14,
+        "taxable_value": 19544.46,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 977.22
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 9.0,
+        "unit_price": 537.46,
+        "taxable_value": 4837.14,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 241.86
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 10.0,
+        "unit_price": 7977.23,
+        "taxable_value": 79772.3,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14359.01
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 1.0,
+        "unit_price": 40.92,
+        "taxable_value": 40.92,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 4.91
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 33.0,
+        "unit_price": 712.38,
+        "taxable_value": 23508.54,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2821.02
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 14.0,
+        "unit_price": 722.63,
+        "taxable_value": 10116.82,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1214.02
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 1.0,
+        "unit_price": 42.22,
+        "taxable_value": 42.22,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 5.07
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0016",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-09-03",
+    "currency": "INR",
+    "subtotal": 162170.94,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 27948.19,
+    "total": 190119.13,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 12.0,
+        "unit_price": 219.36,
+        "taxable_value": 2632.32,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 315.88
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 18.0,
+        "unit_price": 8142.73,
+        "taxable_value": 146569.14,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 26382.45
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 1.0,
+        "unit_price": 592.97,
+        "taxable_value": 592.97,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 29.65
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 33.0,
+        "unit_price": 44.23,
+        "taxable_value": 1459.59,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 175.15
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 22.0,
+        "unit_price": 172.06,
+        "taxable_value": 3785.32,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 189.27
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 30.0,
+        "unit_price": 237.72,
+        "taxable_value": 7131.6,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 855.79
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0017",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "32AABCM5566R1ZY",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-11-27",
+    "currency": "INR",
+    "subtotal": 1214862.55,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 304246.69,
+    "total": 1519109.24,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 20.0,
+        "unit_price": 6138.0,
+        "taxable_value": 122760.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22096.8
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 20.0,
+        "unit_price": 2992.31,
+        "taxable_value": 59846.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10772.32
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 3.0,
+        "unit_price": 2161.99,
+        "taxable_value": 6485.97,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1167.47
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 1.0,
+        "unit_price": 9422.71,
+        "taxable_value": 9422.71,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1696.09
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 28.0,
+        "unit_price": 1977.61,
+        "taxable_value": 55373.08,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9967.15
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 27.0,
+        "unit_price": 31693.12,
+        "taxable_value": 855714.24,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 239599.99
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 37.0,
+        "unit_price": 2670.13,
+        "taxable_value": 98794.81,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17783.07
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 2.0,
+        "unit_price": 3232.77,
+        "taxable_value": 6465.54,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1163.8
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0021",
+    "supplier_name": "Deccan IT Peripherals Pvt Ltd",
+    "supplier_gstin": "36AABCD7890L1Z4",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-06-02",
+    "currency": "INR",
+    "subtotal": 299207.12,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 57887.54,
+    "total": 357094.66,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 10.0,
+        "unit_price": 499.89,
+        "taxable_value": 4998.9,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 249.94
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 35.0,
+        "unit_price": 5459.55,
+        "taxable_value": 191084.25,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 34395.17
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 19.0,
+        "unit_price": 244.11,
+        "taxable_value": 4638.09,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 556.57
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 37.0,
+        "unit_price": 574.64,
+        "taxable_value": 21261.68,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 1063.08
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 17.0,
+        "unit_price": 4542.6,
+        "taxable_value": 77224.2,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 21622.78
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0022",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-11-21",
+    "currency": "INR",
+    "subtotal": 1779161.05,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 406476.29,
+    "total": 2185034.39,
+    "line_items": [
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 34.0,
+        "unit_price": 3605.39,
+        "taxable_value": 122583.26,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22064.99
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 12.0,
+        "unit_price": 9431.61,
+        "taxable_value": 113179.32,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20372.28
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 36.0,
+        "unit_price": 2149.29,
+        "taxable_value": 77374.44,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13927.4
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 18.0,
+        "unit_price": 6730.9,
+        "taxable_value": 121156.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 21808.12
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 20.0,
+        "unit_price": 202.48,
+        "taxable_value": 4049.6,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 202.48
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 6.0,
+        "unit_price": 12650.08,
+        "taxable_value": 75900.48,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13662.09
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 39.0,
+        "unit_price": 1952.97,
+        "taxable_value": 76165.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13709.85
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 13.0,
+        "unit_price": 11397.65,
+        "taxable_value": 148169.45,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 26670.5
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 21.0,
+        "unit_price": 39238.91,
+        "taxable_value": 824017.11,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 230724.79
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 1.0,
+        "unit_price": 38677.64,
+        "taxable_value": 38677.64,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 10829.74
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 1.0,
+        "unit_price": 4842.56,
+        "taxable_value": 4842.56,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 1355.92
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 18.0,
+        "unit_price": 9613.62,
+        "taxable_value": 173045.16,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 31148.13
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0023",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-08-12",
+    "currency": "INR",
+    "subtotal": 554181.4,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 98335.5,
+    "total": 652516.9,
+    "line_items": [
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 15.0,
+        "unit_price": 7087.18,
+        "taxable_value": 106307.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19135.39
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 30.0,
+        "unit_price": 5472.55,
+        "taxable_value": 164176.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 29551.77
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 36.0,
+        "unit_price": 3485.16,
+        "taxable_value": 125465.76,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22583.84
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 28.0,
+        "unit_price": 2906.62,
+        "taxable_value": 81385.36,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14649.36
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 38.0,
+        "unit_price": 274.75,
+        "taxable_value": 10440.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1252.86
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 10.0,
+        "unit_price": 5322.67,
+        "taxable_value": 53226.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9580.81
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 22.0,
+        "unit_price": 599.04,
+        "taxable_value": 13178.88,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1581.47
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0026",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-11-11",
+    "currency": "INR",
+    "subtotal": 1208940.42,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 272457.79,
+    "total": 1481398.21,
+    "line_items": [
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 27.0,
+        "unit_price": 44.33,
+        "taxable_value": 1196.91,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 143.63
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 21.0,
+        "unit_price": 261.97,
+        "taxable_value": 5501.37,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 660.16
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 25.0,
+        "unit_price": 601.14,
+        "taxable_value": 15028.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1803.42
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 22.0,
+        "unit_price": 483.19,
+        "taxable_value": 10630.18,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 531.51
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 30.0,
+        "unit_price": 154.6,
+        "taxable_value": 4638.0,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 30.0,
+        "unit_price": 4394.68,
+        "taxable_value": 131840.4,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 36915.31
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 10.0,
+        "unit_price": 33060.79,
+        "taxable_value": 330607.9,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 92570.21
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 5.0,
+        "unit_price": 509.32,
+        "taxable_value": 2546.6,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 127.33
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 36.0,
+        "unit_price": 8778.35,
+        "taxable_value": 316020.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 56883.71
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 29.0,
+        "unit_price": 4849.45,
+        "taxable_value": 140634.05,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 39377.53
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 13.0,
+        "unit_price": 494.63,
+        "taxable_value": 6430.19,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 321.51
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 1.0,
+        "unit_price": 183.0,
+        "taxable_value": 183.0,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 9.15
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 23.0,
+        "unit_price": 5984.92,
+        "taxable_value": 137653.16,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 24777.57
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 31.0,
+        "unit_price": 3234.56,
+        "taxable_value": 100271.36,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 18048.84
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 12.0,
+        "unit_price": 479.85,
+        "taxable_value": 5758.2,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 287.91
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0027",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "32AABCM5566R1ZY",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-05-30",
+    "currency": "INR",
+    "subtotal": 2999829.05,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 734187.41,
+    "total": 3734016.46,
+    "line_items": [
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 33.0,
+        "unit_price": 150.56,
+        "taxable_value": 4968.48,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 7.0,
+        "unit_price": 35050.34,
+        "taxable_value": 245352.38,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 68698.67
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 33.0,
+        "unit_price": 4456.97,
+        "taxable_value": 147080.01,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 41182.4
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 31.0,
+        "unit_price": 8131.83,
+        "taxable_value": 252086.73,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 45375.61
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 35.0,
+        "unit_price": 12299.75,
+        "taxable_value": 430491.25,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 77488.43
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 40.0,
+        "unit_price": 145.23,
+        "taxable_value": 5809.2,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 28.0,
+        "unit_price": 2041.56,
+        "taxable_value": 57163.68,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10289.46
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 29.0,
+        "unit_price": 629.71,
+        "taxable_value": 18261.59,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2191.39
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 8.0,
+        "unit_price": 36044.89,
+        "taxable_value": 288359.12,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 80740.55
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 39.0,
+        "unit_price": 5868.82,
+        "taxable_value": 228883.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 41199.12
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 38.0,
+        "unit_price": 5120.06,
+        "taxable_value": 194562.28,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 54477.44
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 4.0,
+        "unit_price": 6520.37,
+        "taxable_value": 26081.48,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4694.67
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 32.0,
+        "unit_price": 45.56,
+        "taxable_value": 1457.92,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 174.95
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 31.0,
+        "unit_price": 35435.93,
+        "taxable_value": 1098513.83,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 307583.87
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 16.0,
+        "unit_price": 47.32,
+        "taxable_value": 757.12,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 90.85
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0028",
+    "supplier_name": "Narmada Electricals & Cables LLP",
+    "supplier_gstin": "24AABFN9012H1ZK",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-09-10",
+    "currency": "INR",
+    "subtotal": 74223.88,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 13255.49,
+    "total": 87479.37,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 4.0,
+        "unit_price": 267.75,
+        "taxable_value": 1071.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 128.52
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 3.0,
+        "unit_price": 9276.66,
+        "taxable_value": 27829.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5009.4
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 1.0,
+        "unit_price": 675.92,
+        "taxable_value": 675.92,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 81.11
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 14.0,
+        "unit_price": 3189.07,
+        "taxable_value": 44646.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8036.46
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0029",
+    "supplier_name": "Aarav Office Solutions Pvt Ltd",
+    "supplier_gstin": "27AABCA1234F1Z9",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-05-27",
+    "currency": "INR",
+    "subtotal": 1693203.39,
+    "cgst": 211310.15,
+    "sgst": 211310.15,
+    "igst": 0.0,
+    "total": 2115823.69,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 6.0,
+        "unit_price": 4641.06,
+        "taxable_value": 27846.36,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 7796.98
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 17.0,
+        "unit_price": 7901.4,
+        "taxable_value": 134323.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 24178.28
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 9.0,
+        "unit_price": 187.79,
+        "taxable_value": 1690.11,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 84.51
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 3.0,
+        "unit_price": 33939.03,
+        "taxable_value": 101817.09,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 28508.79
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 40.0,
+        "unit_price": 6720.24,
+        "taxable_value": 268809.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 48385.73
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 16.0,
+        "unit_price": 593.81,
+        "taxable_value": 9500.96,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1140.12
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 17.0,
+        "unit_price": 5443.79,
+        "taxable_value": 92544.43,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16658.0
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 32.0,
+        "unit_price": 33020.97,
+        "taxable_value": 1056671.04,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 295867.89
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0031",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-22",
+    "currency": "INR",
+    "subtotal": 434972.01,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 90758.19,
+    "total": 525730.2,
+    "line_items": [
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 30.0,
+        "unit_price": 2289.04,
+        "taxable_value": 68671.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12360.82
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 19.0,
+        "unit_price": 2644.35,
+        "taxable_value": 50242.65,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9043.68
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 28.0,
+        "unit_price": 4451.15,
+        "taxable_value": 124632.2,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 34897.02
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 8701.18,
+        "taxable_value": 191425.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 34456.67
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0033",
+    "supplier_name": "Sri Lakshmi Stationers & Printers",
+    "supplier_gstin": "33AAECS5678G1Z5",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-08-13",
+    "currency": "INR",
+    "subtotal": 54762.68,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 14648.47,
+    "total": 69411.15,
+    "line_items": [
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 2.0,
+        "unit_price": 3425.39,
+        "taxable_value": 6850.78,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1233.14
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 10.0,
+        "unit_price": 4791.19,
+        "taxable_value": 47911.9,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 13415.33
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0034",
+    "supplier_name": "Bharat Steel & Hardware Corp",
+    "supplier_gstin": "07AABCB1122P1ZU",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-07-19",
+    "currency": "INR",
+    "subtotal": 1416976.66,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 339489.61,
+    "total": 1756466.27,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 7.0,
+        "unit_price": 9403.33,
+        "taxable_value": 65823.31,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11848.2
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 38.0,
+        "unit_price": 2636.74,
+        "taxable_value": 100196.12,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 18035.3
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 18.0,
+        "unit_price": 216.03,
+        "taxable_value": 3888.54,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 466.62
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 38.0,
+        "unit_price": 2057.03,
+        "taxable_value": 78167.14,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14070.09
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 19.0,
+        "unit_price": 2033.34,
+        "taxable_value": 38633.46,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6954.02
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 21.0,
+        "unit_price": 612.21,
+        "taxable_value": 12856.41,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1542.77
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 28.0,
+        "unit_price": 698.41,
+        "taxable_value": 19555.48,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2346.66
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 2.0,
+        "unit_price": 235.48,
+        "taxable_value": 470.96,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 56.52
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 24.0,
+        "unit_price": 36100.04,
+        "taxable_value": 866400.96,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 242592.27
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 18.0,
+        "unit_price": 2236.31,
+        "taxable_value": 40253.58,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7245.64
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 16.0,
+        "unit_price": 5797.65,
+        "taxable_value": 92762.4,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16697.23
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 30.0,
+        "unit_price": 3265.61,
+        "taxable_value": 97968.3,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17634.29
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0036",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-10",
+    "currency": "INR",
+    "subtotal": 181790.9,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 29673.04,
+    "total": 209526.65,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 14.0,
+        "unit_price": 568.68,
+        "taxable_value": 7961.52,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 398.08
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 33.0,
+        "unit_price": 469.54,
+        "taxable_value": 15494.82,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 774.74
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 10.0,
+        "unit_price": 5699.28,
+        "taxable_value": 56992.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10258.7
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 32.0,
+        "unit_price": 3166.93,
+        "taxable_value": 101341.76,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 18241.52
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0037",
+    "supplier_name": "Aarav Office Solutions Pvt Ltd",
+    "supplier_gstin": "27AABCA1234F1Z9",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-06-15",
+    "currency": "INR",
+    "subtotal": 809869.44,
+    "cgst": 71972.37,
+    "sgst": 71972.37,
+    "igst": 0.0,
+    "total": 953814.18,
+    "line_items": [
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 5.0,
+        "unit_price": 49.89,
+        "taxable_value": 249.45,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 29.93
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 22.0,
+        "unit_price": 694.05,
+        "taxable_value": 15269.1,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1832.29
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 32.0,
+        "unit_price": 156.36,
+        "taxable_value": 5003.52,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 9.0,
+        "unit_price": 12189.49,
+        "taxable_value": 109705.41,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19746.97
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 14.0,
+        "unit_price": 5926.99,
+        "taxable_value": 82977.86,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14936.01
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 30.0,
+        "unit_price": 3253.39,
+        "taxable_value": 97601.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17568.31
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 37.0,
+        "unit_price": 10919.44,
+        "taxable_value": 404019.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 72723.47
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 12.0,
+        "unit_price": 7920.26,
+        "taxable_value": 95043.12,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17107.76
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0039",
+    "supplier_name": "Bharat Steel & Hardware Corp",
+    "supplier_gstin": "07AABCB1122P1ZU",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-10-16",
+    "currency": "INR",
+    "subtotal": 1438332.43,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 357091.63,
+    "total": 1795424.06,
+    "line_items": [
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 30.0,
+        "unit_price": 33014.52,
+        "taxable_value": 990435.6,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 277321.97
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 34.0,
+        "unit_price": 8258.8,
+        "taxable_value": 280799.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 50543.86
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 30.0,
+        "unit_price": 3261.22,
+        "taxable_value": 97836.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17610.59
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 27.0,
+        "unit_price": 2151.86,
+        "taxable_value": 58100.22,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10458.04
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 9.0,
+        "unit_price": 249.29,
+        "taxable_value": 2243.61,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 269.23
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 30.0,
+        "unit_price": 246.65,
+        "taxable_value": 7399.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 887.94
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 10.0,
+        "unit_price": 151.77,
+        "taxable_value": 1517.7,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0040",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-07-26",
+    "currency": "INR",
+    "subtotal": 1037075.59,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 237441.51,
+    "total": 1274517.1,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 36.0,
+        "unit_price": 4410.54,
+        "taxable_value": 158779.44,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 44458.24
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 2.0,
+        "unit_price": 39342.42,
+        "taxable_value": 78684.84,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 22031.76
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 8.0,
+        "unit_price": 148.98,
+        "taxable_value": 1191.84,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 5.0,
+        "unit_price": 8070.43,
+        "taxable_value": 40352.15,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7263.39
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 14.0,
+        "unit_price": 6525.4,
+        "taxable_value": 91355.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16444.01
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 9.0,
+        "unit_price": 187.29,
+        "taxable_value": 1685.61,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 84.28
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 22.0,
+        "unit_price": 5368.35,
+        "taxable_value": 118103.7,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 33069.04
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 4.0,
+        "unit_price": 39111.88,
+        "taxable_value": 156447.52,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 43805.31
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 29.0,
+        "unit_price": 3082.11,
+        "taxable_value": 89381.19,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16088.61
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 25.0,
+        "unit_price": 6995.7,
+        "taxable_value": 174892.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 31480.65
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 40.0,
+        "unit_price": 3155.03,
+        "taxable_value": 126201.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22716.22
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0041",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-11-01",
+    "currency": "INR",
+    "subtotal": 324808.45,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 68340.22,
+    "total": 393148.67,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 22.0,
+        "unit_price": 4488.5,
+        "taxable_value": 98747.0,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 27649.16
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 11.0,
+        "unit_price": 11485.59,
+        "taxable_value": 126341.49,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22741.47
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 17.0,
+        "unit_price": 5865.88,
+        "taxable_value": 99719.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17949.59
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0042",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-05-20",
+    "currency": "INR",
+    "subtotal": 1247002.33,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 333954.8,
+    "total": 1580957.13,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 28.0,
+        "unit_price": 556.61,
+        "taxable_value": 15585.08,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 779.25
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 13.0,
+        "unit_price": 472.19,
+        "taxable_value": 6138.47,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 306.92
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 18.0,
+        "unit_price": 5383.37,
+        "taxable_value": 96900.66,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17442.12
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 20.0,
+        "unit_price": 43.86,
+        "taxable_value": 877.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 105.26
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 33.0,
+        "unit_price": 32773.29,
+        "taxable_value": 1081518.57,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 302825.2
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 9.0,
+        "unit_price": 4958.75,
+        "taxable_value": 44628.75,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 12496.05
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 9.0,
+        "unit_price": 150.4,
+        "taxable_value": 1353.6,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0043",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-06-26",
+    "currency": "INR",
+    "subtotal": 332499.73,
+    "cgst": 29269.04,
+    "sgst": 29269.05,
+    "igst": 0.0,
+    "total": 390009.3,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 5.0,
+        "unit_price": 236.35,
+        "taxable_value": 1181.75,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 141.81
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 13.0,
+        "unit_price": 8479.27,
+        "taxable_value": 110230.51,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19841.49
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 24.0,
+        "unit_price": 667.69,
+        "taxable_value": 16024.56,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1922.95
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 4.0,
+        "unit_price": 6917.85,
+        "taxable_value": 27671.4,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4980.85
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 13.0,
+        "unit_price": 8790.68,
+        "taxable_value": 114278.84,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20570.19
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 11.0,
+        "unit_price": 195.44,
+        "taxable_value": 2149.84,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 107.49
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 19.0,
+        "unit_price": 3208.57,
+        "taxable_value": 60962.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10973.31
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0044",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-06",
+    "currency": "INR",
+    "subtotal": 421936.65,
+    "cgst": 38337.67,
+    "sgst": 38337.67,
+    "igst": 0.0,
+    "total": 498611.99,
+    "line_items": [
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 28.0,
+        "unit_price": 3338.49,
+        "taxable_value": 93477.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16825.99
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 4.0,
+        "unit_price": 4611.19,
+        "taxable_value": 18444.76,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 5164.53
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 11.0,
+        "unit_price": 142.33,
+        "taxable_value": 1565.63,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 14.0,
+        "unit_price": 3533.42,
+        "taxable_value": 49467.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8904.22
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 6.0,
+        "unit_price": 141.89,
+        "taxable_value": 851.34,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 29.0,
+        "unit_price": 171.3,
+        "taxable_value": 4967.7,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 248.38
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 1.0,
+        "unit_price": 614.63,
+        "taxable_value": 614.63,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 73.76
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 23.0,
+        "unit_price": 1868.87,
+        "taxable_value": 42984.01,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7737.12
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 9525.59,
+        "taxable_value": 209562.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 37721.34
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0046",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-09-22",
+    "currency": "INR",
+    "subtotal": 2522750.19,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 570892.52,
+    "total": 3093642.71,
+    "line_items": [
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 33.0,
+        "unit_price": 7217.47,
+        "taxable_value": 238176.51,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 42871.77
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 33.0,
+        "unit_price": 43.9,
+        "taxable_value": 1448.7,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 173.84
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 27.0,
+        "unit_price": 37934.89,
+        "taxable_value": 1024242.03,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 286787.77
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 2.0,
+        "unit_price": 3032.98,
+        "taxable_value": 6065.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1091.87
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 30.0,
+        "unit_price": 7833.62,
+        "taxable_value": 235008.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 42301.55
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 11.0,
+        "unit_price": 3489.78,
+        "taxable_value": 38387.58,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6909.76
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 40.0,
+        "unit_price": 8046.82,
+        "taxable_value": 321872.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 57937.1
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 23.0,
+        "unit_price": 147.11,
+        "taxable_value": 3383.53,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 4.0,
+        "unit_price": 7357.79,
+        "taxable_value": 29431.16,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5297.61
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 1.0,
+        "unit_price": 7691.42,
+        "taxable_value": 7691.42,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1384.46
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 29.0,
+        "unit_price": 11436.27,
+        "taxable_value": 331651.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 59697.33
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 34.0,
+        "unit_price": 4443.77,
+        "taxable_value": 151088.18,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 42304.69
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 22.0,
+        "unit_price": 2721.26,
+        "taxable_value": 59867.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10776.19
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 13.0,
+        "unit_price": 50.73,
+        "taxable_value": 659.49,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 79.14
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 21.0,
+        "unit_price": 3513.08,
+        "taxable_value": 73774.68,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13279.44
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0048",
+    "supplier_name": "Sri Lakshmi Stationers & Printers",
+    "supplier_gstin": "33AAECS5678G1Z5",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-06-02",
+    "currency": "INR",
+    "subtotal": 395714.56,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 69648.93,
+    "total": 465363.49,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 30.0,
+        "unit_price": 8059.02,
+        "taxable_value": 241770.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 43518.71
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 24.0,
+        "unit_price": 261.96,
+        "taxable_value": 6287.04,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 754.44
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 19.0,
+        "unit_price": 739.38,
+        "taxable_value": 14048.22,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1685.79
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 25.0,
+        "unit_price": 239.72,
+        "taxable_value": 5993.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 719.16
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 10.0,
+        "unit_price": 12761.57,
+        "taxable_value": 127615.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 22970.83
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0049",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "24AABCO9876Z1Z0",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-12-06",
+    "currency": "INR",
+    "subtotal": 2020081.84,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 530927.87,
+    "total": 2551009.71,
+    "line_items": [
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 7.0,
+        "unit_price": 10195.42,
+        "taxable_value": 71367.94,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12846.23
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 27.0,
+        "unit_price": 1917.62,
+        "taxable_value": 51775.74,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9319.63
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 24.0,
+        "unit_price": 7210.0,
+        "taxable_value": 173040.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 31147.2
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 8.0,
+        "unit_price": 36829.15,
+        "taxable_value": 294633.2,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 82497.3
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 17.0,
+        "unit_price": 165.85,
+        "taxable_value": 2819.45,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 33.0,
+        "unit_price": 586.3,
+        "taxable_value": 19347.9,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2321.75
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 35.0,
+        "unit_price": 38228.1,
+        "taxable_value": 1337983.5,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 374635.38
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 13.0,
+        "unit_price": 4917.95,
+        "taxable_value": 63933.35,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 17901.34
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 26.0,
+        "unit_price": 199.26,
+        "taxable_value": 5180.76,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 259.04
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0051",
+    "supplier_name": "Shree Ganesh Traders (श्री गणेश ट्रेडर्स)",
+    "supplier_gstin": "27AABCS3456K1Z4",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-11-21",
+    "currency": "INR",
+    "subtotal": 289362.88,
+    "cgst": 27790.47,
+    "sgst": 27790.46,
+    "igst": 0.0,
+    "total": 344943.81,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 13.0,
+        "unit_price": 4790.67,
+        "taxable_value": 62278.71,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 17438.04
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 5.0,
+        "unit_price": 581.81,
+        "taxable_value": 2909.05,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 145.45
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 36.0,
+        "unit_price": 503.01,
+        "taxable_value": 18108.36,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 905.42
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 35.0,
+        "unit_price": 1869.96,
+        "taxable_value": 65448.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11780.75
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 30.0,
+        "unit_price": 3266.05,
+        "taxable_value": 97981.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17636.67
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 7.0,
+        "unit_price": 5303.3,
+        "taxable_value": 37123.1,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6682.16
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 2.0,
+        "unit_price": 2756.78,
+        "taxable_value": 5513.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 992.44
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0053",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-07-30",
+    "currency": "INR",
+    "subtotal": 786188.38,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 153659.19,
+    "total": 939847.57,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 15.0,
+        "unit_price": 5160.93,
+        "taxable_value": 77413.95,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13934.51
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 8.0,
+        "unit_price": 151.65,
+        "taxable_value": 1213.2,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 14.0,
+        "unit_price": 241.96,
+        "taxable_value": 3387.44,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 406.49
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 26.0,
+        "unit_price": 5358.37,
+        "taxable_value": 139317.62,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 25077.17
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 14.0,
+        "unit_price": 5845.57,
+        "taxable_value": 81837.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14730.84
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 39.0,
+        "unit_price": 6968.68,
+        "taxable_value": 271778.52,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 48920.13
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 2.0,
+        "unit_price": 256.93,
+        "taxable_value": 513.86,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 61.66
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 25.0,
+        "unit_price": 178.49,
+        "taxable_value": 4462.25,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 223.11
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 13.0,
+        "unit_price": 170.89,
+        "taxable_value": 2221.57,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 111.08
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 3.0,
+        "unit_price": 259.9,
+        "taxable_value": 779.7,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 93.56
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 30.0,
+        "unit_price": 2112.25,
+        "taxable_value": 63367.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11406.15
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 6.0,
+        "unit_price": 143.03,
+        "taxable_value": 858.18,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 31.0,
+        "unit_price": 4437.52,
+        "taxable_value": 137563.12,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 38517.67
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 29.0,
+        "unit_price": 50.81,
+        "taxable_value": 1473.49,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 176.82
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0054",
+    "supplier_name": "Bharat Steel & Hardware Corp",
+    "supplier_gstin": "07AABCB1122P1ZU",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-12-03",
+    "currency": "INR",
+    "subtotal": 397443.5,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 67813.34,
+    "total": 465256.84,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 15.0,
+        "unit_price": 566.04,
+        "taxable_value": 8490.6,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 424.53
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 26.0,
+        "unit_price": 6505.19,
+        "taxable_value": 169134.94,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 30444.29
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 36.0,
+        "unit_price": 560.41,
+        "taxable_value": 20174.76,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 1008.74
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 40.0,
+        "unit_price": 4991.08,
+        "taxable_value": 199643.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 35935.78
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0055",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-06-12",
+    "currency": "INR",
+    "subtotal": 4745.7,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 569.48,
+    "total": 5315.18,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 18.0,
+        "unit_price": 263.65,
+        "taxable_value": 4745.7,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 569.48
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0059",
+    "supplier_name": "Rajputana Furniture Works (राजपूताना फर्नीचर)",
+    "supplier_gstin": "08AABCR9900V1ZI",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-05-31",
+    "currency": "INR",
+    "subtotal": 416275.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 72341.0,
+    "total": 488616.0,
+    "line_items": [
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 4.0,
+        "unit_price": 47.27,
+        "taxable_value": 189.08,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 22.69
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 24.0,
+        "unit_price": 8616.53,
+        "taxable_value": 206796.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 37223.41
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 9.0,
+        "unit_price": 239.41,
+        "taxable_value": 2154.69,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 258.56
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 4.0,
+        "unit_price": 7801.72,
+        "taxable_value": 31206.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5617.24
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 16.0,
+        "unit_price": 3214.84,
+        "taxable_value": 51437.44,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9258.74
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 33.0,
+        "unit_price": 3201.83,
+        "taxable_value": 105660.39,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19018.87
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 33.0,
+        "unit_price": 570.6,
+        "taxable_value": 18829.8,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 941.49
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0060",
+    "supplier_name": "Sri Lakshmi Stationers & Printers",
+    "supplier_gstin": "33AAECS5678G1Z5",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-09-05",
+    "currency": "INR",
+    "subtotal": 874766.78,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 153339.05,
+    "total": 1028105.83,
+    "line_items": [
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 11829.75,
+        "taxable_value": 260254.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 46845.81
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 40.0,
+        "unit_price": 49.1,
+        "taxable_value": 1964.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 235.68
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 2.0,
+        "unit_price": 46.69,
+        "taxable_value": 93.38,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 11.21
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 7.0,
+        "unit_price": 10444.08,
+        "taxable_value": 73108.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13159.54
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 18.0,
+        "unit_price": 2222.58,
+        "taxable_value": 40006.44,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7201.16
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 23.0,
+        "unit_price": 3364.81,
+        "taxable_value": 77390.63,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13930.31
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 36.0,
+        "unit_price": 6737.23,
+        "taxable_value": 242540.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 43657.25
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 10.0,
+        "unit_price": 695.98,
+        "taxable_value": 6959.8,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 835.18
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 32.0,
+        "unit_price": 166.69,
+        "taxable_value": 5334.08,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 32.0,
+        "unit_price": 624.45,
+        "taxable_value": 19982.4,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2397.89
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 39.0,
+        "unit_price": 2992.86,
+        "taxable_value": 116721.54,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 21009.88
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 4.0,
+        "unit_price": 3316.45,
+        "taxable_value": 13265.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 2387.84
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 25.0,
+        "unit_price": 246.57,
+        "taxable_value": 6164.25,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 739.71
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 20.0,
+        "unit_price": 162.56,
+        "taxable_value": 3251.2,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 12.0,
+        "unit_price": 644.16,
+        "taxable_value": 7729.92,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 927.59
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0062",
+    "supplier_name": "Aarav Office Solutions Pvt Ltd",
+    "supplier_gstin": "27AABCA1234F1Z9",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-07-15",
+    "currency": "INR",
+    "subtotal": 344059.1,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 64618.96,
+    "total": 408678.06,
+    "line_items": [
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 7.0,
+        "unit_price": 12558.68,
+        "taxable_value": 87910.76,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 15823.94
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 35.0,
+        "unit_price": 6148.62,
+        "taxable_value": 215201.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 38736.31
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 1.0,
+        "unit_price": 34795.96,
+        "taxable_value": 34795.96,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 9742.87
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 4.0,
+        "unit_price": 658.0,
+        "taxable_value": 2632.0,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 315.84
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 22.0,
+        "unit_price": 159.94,
+        "taxable_value": 3518.68,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0065",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-10-09",
+    "currency": "INR",
+    "subtotal": 663702.91,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 117750.02,
+    "total": 781452.93,
+    "line_items": [
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 25.0,
+        "unit_price": 2794.58,
+        "taxable_value": 69864.5,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12575.61
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 11.0,
+        "unit_price": 573.44,
+        "taxable_value": 6307.84,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 315.39
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 26.0,
+        "unit_price": 10107.86,
+        "taxable_value": 262804.36,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 47304.78
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 7.0,
+        "unit_price": 2084.38,
+        "taxable_value": 14590.66,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 2626.32
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 40.0,
+        "unit_price": 172.4,
+        "taxable_value": 6896.0,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 344.8
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 4.0,
+        "unit_price": 7000.68,
+        "taxable_value": 28002.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5040.49
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 3.0,
+        "unit_price": 7259.45,
+        "taxable_value": 21778.35,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3920.1
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 33.0,
+        "unit_price": 7680.56,
+        "taxable_value": 253458.48,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 45622.53
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0066",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-05-11",
+    "currency": "INR",
+    "subtotal": 164327.66,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 26122.13,
+    "total": 190449.79,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 19.0,
+        "unit_price": 471.42,
+        "taxable_value": 8956.98,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 447.85
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 20.0,
+        "unit_price": 2925.68,
+        "taxable_value": 58513.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10532.45
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 14.0,
+        "unit_price": 47.77,
+        "taxable_value": 668.78,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 80.25
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 38.0,
+        "unit_price": 683.43,
+        "taxable_value": 25970.34,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 3116.44
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 24.0,
+        "unit_price": 49.04,
+        "taxable_value": 1176.96,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 141.24
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 4.0,
+        "unit_price": 47.26,
+        "taxable_value": 189.04,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 22.68
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 1.0,
+        "unit_price": 564.61,
+        "taxable_value": 564.61,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 28.23
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 39.0,
+        "unit_price": 230.23,
+        "taxable_value": 8978.97,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1077.48
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 9.0,
+        "unit_price": 6589.82,
+        "taxable_value": 59308.38,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10675.51
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0067",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-06-04",
+    "currency": "INR",
+    "subtotal": 528256.44,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 129282.32,
+    "total": 657538.76,
+    "line_items": [
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 5.0,
+        "unit_price": 31334.53,
+        "taxable_value": 156672.65,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 43868.34
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 26.0,
+        "unit_price": 4840.3,
+        "taxable_value": 125847.8,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 35237.38
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 3.0,
+        "unit_price": 274.99,
+        "taxable_value": 824.97,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 99.0
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 32.0,
+        "unit_price": 5451.88,
+        "taxable_value": 174460.16,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 31402.83
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 2.0,
+        "unit_price": 32793.33,
+        "taxable_value": 65586.66,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 18364.26
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 22.0,
+        "unit_price": 177.4,
+        "taxable_value": 3902.8,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 195.14
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 22.0,
+        "unit_price": 43.7,
+        "taxable_value": 961.4,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 115.37
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0068",
+    "supplier_name": "Bharat Steel & Hardware Corp",
+    "supplier_gstin": "07AABCB1122P1ZU",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-07-01",
+    "currency": "INR",
+    "subtotal": 124452.66,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 28147.33,
+    "total": 152599.99,
+    "line_items": [
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 12.0,
+        "unit_price": 5425.15,
+        "taxable_value": 65101.8,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 18228.5
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 30.0,
+        "unit_price": 195.98,
+        "taxable_value": 5879.4,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 293.97
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 17.0,
+        "unit_price": 3145.38,
+        "taxable_value": 53471.46,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9624.86
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0069",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-10-24",
+    "currency": "INR",
+    "subtotal": 872826.03,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 244391.29,
+    "total": 1117217.32,
+    "line_items": [
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 27.0,
+        "unit_price": 32326.89,
+        "taxable_value": 872826.03,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 244391.29
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0072",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-07-14",
+    "currency": "INR",
+    "subtotal": 1086174.76,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 193952.57,
+    "total": 1280127.33,
+    "line_items": [
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 10.0,
+        "unit_price": 594.15,
+        "taxable_value": 5941.5,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 297.07
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 4.0,
+        "unit_price": 2275.27,
+        "taxable_value": 9101.08,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1638.19
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 23.0,
+        "unit_price": 180.69,
+        "taxable_value": 4155.87,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 207.79
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 27.0,
+        "unit_price": 2733.23,
+        "taxable_value": 73797.21,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13283.5
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 23.0,
+        "unit_price": 12486.05,
+        "taxable_value": 287179.15,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 51692.25
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 14.0,
+        "unit_price": 5602.61,
+        "taxable_value": 78436.54,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 14118.58
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 32.0,
+        "unit_price": 2071.83,
+        "taxable_value": 66298.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11933.74
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 32.0,
+        "unit_price": 4994.74,
+        "taxable_value": 159831.68,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 28769.7
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 9.0,
+        "unit_price": 151.99,
+        "taxable_value": 1367.91,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 11.0,
+        "unit_price": 8183.07,
+        "taxable_value": 90013.77,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16202.48
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 37.0,
+        "unit_price": 8379.77,
+        "taxable_value": 310051.49,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 55809.27
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0074",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCO9876Z1Z0",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-06-27",
+    "currency": "INR",
+    "subtotal": 1809891.53,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 402951.9,
+    "total": 2212843.43,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 23.0,
+        "unit_price": 5843.95,
+        "taxable_value": 134410.85,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 24193.95
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 5.0,
+        "unit_price": 2184.01,
+        "taxable_value": 10920.05,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1965.61
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 28.0,
+        "unit_price": 6015.89,
+        "taxable_value": 168444.92,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 30320.09
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 22.0,
+        "unit_price": 45.6,
+        "taxable_value": 1003.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 120.38
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 17.0,
+        "unit_price": 4338.46,
+        "taxable_value": 73753.82,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 20651.07
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 30.0,
+        "unit_price": 3584.07,
+        "taxable_value": 107522.1,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19353.98
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 31.0,
+        "unit_price": 8668.16,
+        "taxable_value": 268712.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 48368.33
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 31.0,
+        "unit_price": 135.72,
+        "taxable_value": 4207.32,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 37.0,
+        "unit_price": 2028.64,
+        "taxable_value": 75059.68,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13510.74
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 17.0,
+        "unit_price": 38266.4,
+        "taxable_value": 650528.8,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 182148.06
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 8.0,
+        "unit_price": 2214.57,
+        "taxable_value": 17716.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3188.98
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 11.0,
+        "unit_price": 5133.88,
+        "taxable_value": 56472.68,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 15812.35
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 37.0,
+        "unit_price": 2886.53,
+        "taxable_value": 106801.61,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19224.29
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 14.0,
+        "unit_price": 9561.14,
+        "taxable_value": 133855.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 24094.07
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 3.0,
+        "unit_price": 160.34,
+        "taxable_value": 481.02,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0075",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-10-12",
+    "currency": "INR",
+    "subtotal": 1167218.41,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 227065.07,
+    "total": 1394283.48,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 32.0,
+        "unit_price": 8868.29,
+        "taxable_value": 283785.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 51081.35
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 18.0,
+        "unit_price": 3194.93,
+        "taxable_value": 57508.74,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10351.57
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 23.0,
+        "unit_price": 8169.38,
+        "taxable_value": 187895.74,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 33821.23
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 5.0,
+        "unit_price": 33931.53,
+        "taxable_value": 169657.65,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 47504.14
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 12.0,
+        "unit_price": 3053.6,
+        "taxable_value": 36643.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6595.78
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 35.0,
+        "unit_price": 12335.08,
+        "taxable_value": 431727.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 77711.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0076",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-07-17",
+    "currency": "INR",
+    "subtotal": 443929.1,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 88984.4,
+    "total": 532913.5,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 23.0,
+        "unit_price": 8932.34,
+        "taxable_value": 205443.82,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 36979.89
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 31.0,
+        "unit_price": 48.68,
+        "taxable_value": 1509.08,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 181.09
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 20.0,
+        "unit_price": 4583.85,
+        "taxable_value": 91677.0,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 25669.56
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 40.0,
+        "unit_price": 3632.48,
+        "taxable_value": 145299.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 26153.86
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0077",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-07-22",
+    "currency": "INR",
+    "subtotal": 1705383.89,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 445857.28,
+    "total": 2151241.17,
+    "line_items": [
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 3.0,
+        "unit_price": 38293.97,
+        "taxable_value": 114881.91,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 32166.93
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 31.0,
+        "unit_price": 35515.98,
+        "taxable_value": 1100995.38,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 308278.71
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 25.0,
+        "unit_price": 11465.77,
+        "taxable_value": 286644.25,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 51595.96
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 4.0,
+        "unit_price": 36237.95,
+        "taxable_value": 144951.8,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 40586.5
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 23.0,
+        "unit_price": 503.95,
+        "taxable_value": 11590.85,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 579.54
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 10.0,
+        "unit_price": 4517.73,
+        "taxable_value": 45177.3,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 12649.64
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 7.0,
+        "unit_price": 163.2,
+        "taxable_value": 1142.4,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0078",
+    "supplier_name": "Aarav Office Solutions Pvt Ltd",
+    "supplier_gstin": "24AABCO9876Z1Z0",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-11-19",
+    "currency": "INR",
+    "subtotal": 2445471.19,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 610251.07,
+    "total": 3055722.26,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 3.0,
+        "unit_price": 8038.25,
+        "taxable_value": 24114.75,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4340.65
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 27.0,
+        "unit_price": 234.94,
+        "taxable_value": 6343.38,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 761.21
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 20.0,
+        "unit_price": 8077.06,
+        "taxable_value": 161541.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 29077.42
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 12.0,
+        "unit_price": 2969.92,
+        "taxable_value": 35639.04,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6415.03
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 11.0,
+        "unit_price": 37293.86,
+        "taxable_value": 410232.46,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 114865.09
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 34.0,
+        "unit_price": 37026.59,
+        "taxable_value": 1258904.06,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 352493.14
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 40.0,
+        "unit_price": 241.12,
+        "taxable_value": 9644.8,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1157.38
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 13.0,
+        "unit_price": 2058.57,
+        "taxable_value": 26761.41,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4817.05
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 7.0,
+        "unit_price": 51.52,
+        "taxable_value": 360.64,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 43.28
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 28.0,
+        "unit_price": 581.51,
+        "taxable_value": 16282.28,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 814.11
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 16.0,
+        "unit_price": 5061.38,
+        "taxable_value": 80982.08,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 22674.98
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 29.0,
+        "unit_price": 3197.69,
+        "taxable_value": 92733.01,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16691.94
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 18.0,
+        "unit_price": 183.98,
+        "taxable_value": 3311.64,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 165.58
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 36.0,
+        "unit_price": 8194.33,
+        "taxable_value": 294995.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 53099.26
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 34.0,
+        "unit_price": 694.84,
+        "taxable_value": 23624.56,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2834.95
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0081",
+    "supplier_name": "Hooghly Paper Mills Pvt Ltd",
+    "supplier_gstin": "19AABCH3344Q1Z5",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-06-21",
+    "currency": "INR",
+    "subtotal": 464401.05,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 81805.35,
+    "total": 546206.4,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 35.0,
+        "unit_price": 5968.86,
+        "taxable_value": 208910.1,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 37603.82
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 10.0,
+        "unit_price": 201.26,
+        "taxable_value": 2012.6,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 100.63
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 8.0,
+        "unit_price": 6162.16,
+        "taxable_value": 49297.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8873.51
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 24.0,
+        "unit_price": 251.55,
+        "taxable_value": 6037.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 724.46
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 12.0,
+        "unit_price": 3408.19,
+        "taxable_value": 40898.28,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7361.69
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 10.0,
+        "unit_price": 183.79,
+        "taxable_value": 1837.9,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 91.9
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 9.0,
+        "unit_price": 4900.57,
+        "taxable_value": 44105.13,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7938.92
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 8.0,
+        "unit_price": 725.46,
+        "taxable_value": 5803.68,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 696.44
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 2.0,
+        "unit_price": 3256.66,
+        "taxable_value": 6513.32,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1172.4
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 17.0,
+        "unit_price": 155.22,
+        "taxable_value": 2638.74,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 38.0,
+        "unit_price": 44.23,
+        "taxable_value": 1680.74,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 201.69
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 16.0,
+        "unit_price": 5916.63,
+        "taxable_value": 94666.08,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17039.89
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0082",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-05-28",
+    "currency": "INR",
+    "subtotal": 1005076.78,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 278146.12,
+    "total": 1283222.9,
+    "line_items": [
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 34.0,
+        "unit_price": 176.02,
+        "taxable_value": 5984.68,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 299.23
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 10.0,
+        "unit_price": 37097.07,
+        "taxable_value": 370970.7,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 103871.8
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 2.0,
+        "unit_price": 9494.5,
+        "taxable_value": 18989.0,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3418.02
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 19.0,
+        "unit_price": 32059.6,
+        "taxable_value": 609132.4,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 170557.07
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0084",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "32AABCM5566R1ZY",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-09-15",
+    "currency": "INR",
+    "subtotal": 1794636.25,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 427531.56,
+    "total": 2222167.81,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 35.0,
+        "unit_price": 8119.15,
+        "taxable_value": 284170.25,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 51150.64
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 22.0,
+        "unit_price": 9424.4,
+        "taxable_value": 207336.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 37320.62
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 33.0,
+        "unit_price": 2102.99,
+        "taxable_value": 69398.67,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12491.76
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 32.0,
+        "unit_price": 5455.63,
+        "taxable_value": 174580.16,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 31424.43
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 29.0,
+        "unit_price": 36038.98,
+        "taxable_value": 1045130.42,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 292636.52
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 5.0,
+        "unit_price": 2750.64,
+        "taxable_value": 13753.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 2475.58
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 1.0,
+        "unit_price": 266.75,
+        "taxable_value": 266.75,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 32.01
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0085",
+    "supplier_name": "Surya Solar Components LLP",
+    "supplier_gstin": "24AABCS7788T1Z9",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-10-02",
+    "currency": "INR",
+    "subtotal": 278411.08,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 56446.83,
+    "total": 334857.91,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 5.0,
+        "unit_price": 241.71,
+        "taxable_value": 1208.55,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 145.03
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 17.0,
+        "unit_price": 2949.23,
+        "taxable_value": 50136.91,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9024.64
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 5.0,
+        "unit_price": 632.73,
+        "taxable_value": 3163.65,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 379.64
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 16.0,
+        "unit_price": 5105.71,
+        "taxable_value": 81691.36,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 22873.58
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 3.0,
+        "unit_price": 744.93,
+        "taxable_value": 2234.79,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 268.17
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 38.0,
+        "unit_price": 3052.05,
+        "taxable_value": 115977.9,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20876.02
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 13.0,
+        "unit_price": 222.5,
+        "taxable_value": 2892.5,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 347.1
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 31.0,
+        "unit_price": 680.82,
+        "taxable_value": 21105.42,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2532.65
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0086",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "24AABCO9876Z1Z0",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-10-22",
+    "currency": "INR",
+    "subtotal": 734205.41,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 130667.95,
+    "total": 864873.36,
+    "line_items": [
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 40.0,
+        "unit_price": 2111.06,
+        "taxable_value": 84442.4,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 15199.63
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 40.0,
+        "unit_price": 7769.69,
+        "taxable_value": 310787.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 55941.77
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 40.0,
+        "unit_price": 2180.44,
+        "taxable_value": 87217.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 15699.17
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 12.0,
+        "unit_price": 2005.35,
+        "taxable_value": 24064.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4331.56
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 25.0,
+        "unit_price": 198.35,
+        "taxable_value": 4958.75,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 247.94
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 14.0,
+        "unit_price": 181.09,
+        "taxable_value": 2535.26,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 126.76
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 13.0,
+        "unit_price": 7844.51,
+        "taxable_value": 101978.63,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 18356.15
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 15.0,
+        "unit_price": 3226.83,
+        "taxable_value": 48402.45,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 8712.44
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 12.0,
+        "unit_price": 5488.21,
+        "taxable_value": 65858.52,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11854.53
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 22.0,
+        "unit_price": 180.0,
+        "taxable_value": 3960.0,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 198.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0087",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-08-24",
+    "currency": "INR",
+    "subtotal": 53038.38,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 9702.62,
+    "total": 62741.0,
+    "line_items": [
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 2.0,
+        "unit_price": 7308.77,
+        "taxable_value": 14617.54,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 2631.16
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 6.0,
+        "unit_price": 5201.81,
+        "taxable_value": 31210.86,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5617.95
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 13.0,
+        "unit_price": 189.06,
+        "taxable_value": 2457.78,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 122.89
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 1.0,
+        "unit_price": 4752.2,
+        "taxable_value": 4752.2,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 1330.62
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0088",
+    "supplier_name": "Narmada Electricals & Cables LLP",
+    "supplier_gstin": "24AABFN9012H1ZK",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-10-12",
+    "currency": "INR",
+    "subtotal": 204494.21,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 36622.47,
+    "total": 241116.68,
+    "line_items": [
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 7.0,
+        "unit_price": 148.01,
+        "taxable_value": 1036.07,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 18.0,
+        "unit_price": 11303.23,
+        "taxable_value": 203458.14,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 36622.47
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0089",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-31",
+    "currency": "INR",
+    "subtotal": 2002314.56,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 428833.65,
+    "total": 2431148.21,
+    "line_items": [
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 19.0,
+        "unit_price": 185.82,
+        "taxable_value": 3530.58,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 176.53
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 39.0,
+        "unit_price": 12700.95,
+        "taxable_value": 495337.05,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 89160.67
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 28.0,
+        "unit_price": 2623.02,
+        "taxable_value": 73444.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13220.02
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 2.0,
+        "unit_price": 224.76,
+        "taxable_value": 449.52,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 53.94
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 21.0,
+        "unit_price": 33630.54,
+        "taxable_value": 706241.34,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 197747.58
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 15.0,
+        "unit_price": 8018.16,
+        "taxable_value": 120272.4,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 21649.03
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 5.0,
+        "unit_price": 706.43,
+        "taxable_value": 3532.15,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 423.86
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 5.0,
+        "unit_price": 524.73,
+        "taxable_value": 2623.65,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 131.18
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 37.0,
+        "unit_price": 185.11,
+        "taxable_value": 6849.07,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 342.45
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 37.0,
+        "unit_price": 11313.01,
+        "taxable_value": 418581.37,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 75344.65
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 23.0,
+        "unit_price": 3274.17,
+        "taxable_value": 75305.91,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 13555.06
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 28.0,
+        "unit_price": 3268.48,
+        "taxable_value": 91517.44,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16473.14
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 7.0,
+        "unit_price": 661.36,
+        "taxable_value": 4629.52,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 555.54
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0090",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-09-28",
+    "currency": "INR",
+    "subtotal": 3000489.3,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 713904.73,
+    "total": 3714394.03,
+    "line_items": [
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 3.0,
+        "unit_price": 2694.42,
+        "taxable_value": 8083.26,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 1454.99
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 26.0,
+        "unit_price": 571.13,
+        "taxable_value": 14849.38,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 742.47
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 34.0,
+        "unit_price": 10470.69,
+        "taxable_value": 356003.46,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 64080.62
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 9.0,
+        "unit_price": 203.07,
+        "taxable_value": 1827.63,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 91.38
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 11.0,
+        "unit_price": 4504.74,
+        "taxable_value": 49552.14,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 13874.6
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 29.0,
+        "unit_price": 1980.9,
+        "taxable_value": 57446.1,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 10340.3
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 12.0,
+        "unit_price": 3207.15,
+        "taxable_value": 38485.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6927.44
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 4.0,
+        "unit_price": 8385.22,
+        "taxable_value": 33540.88,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6037.36
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 38.0,
+        "unit_price": 9677.71,
+        "taxable_value": 367752.98,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 66195.54
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 39.0,
+        "unit_price": 39369.2,
+        "taxable_value": 1535398.8,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 429911.66
+      },
+      {
+        "description": "UPS Battery 12V 42Ah",
+        "hsn_sac": "8507",
+        "quantity": 37.0,
+        "unit_price": 4726.91,
+        "taxable_value": 174895.67,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 48970.79
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 39.0,
+        "unit_price": 9298.8,
+        "taxable_value": 362653.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 65277.58
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0091",
+    "supplier_name": "Rajputana Furniture Works (राजपूताना फर्नीचर)",
+    "supplier_gstin": "08AABCR9900V1ZI",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-10-28",
+    "currency": "INR",
+    "subtotal": 372427.43,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 61526.99,
+    "total": 432971.87,
+    "line_items": [
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 13.0,
+        "unit_price": 2217.91,
+        "taxable_value": 28832.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5189.91
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 15.0,
+        "unit_price": 198.51,
+        "taxable_value": 2977.65,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 148.88
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 11.0,
+        "unit_price": 3213.07,
+        "taxable_value": 35343.77,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6361.88
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 34.0,
+        "unit_price": 642.28,
+        "taxable_value": 21837.52,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2620.5
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 26.0,
+        "unit_price": 195.59,
+        "taxable_value": 5085.34,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 254.27
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 17.0,
+        "unit_price": 575.38,
+        "taxable_value": 9781.46,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 489.07
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 13.0,
+        "unit_price": 257.24,
+        "taxable_value": 3344.12,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 401.29
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 28.0,
+        "unit_price": 3208.32,
+        "taxable_value": 89832.96,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16169.93
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 32.0,
+        "unit_price": 716.48,
+        "taxable_value": 22927.36,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 2751.28
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 20.0,
+        "unit_price": 253.01,
+        "taxable_value": 5060.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 607.22
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 31.0,
+        "unit_price": 3655.92,
+        "taxable_value": 113333.52,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 20400.03
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 10.0,
+        "unit_price": 3407.07,
+        "taxable_value": 34070.7,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6132.73
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0094",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-10-30",
+    "currency": "INR",
+    "subtotal": 110513.26,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 19892.39,
+    "total": 130405.65,
+    "line_items": [
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 17.0,
+        "unit_price": 6500.78,
+        "taxable_value": 110513.26,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19892.39
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0095",
+    "supplier_name": "Vindhya Logistics & Packaging",
+    "supplier_gstin": "09AABCV2345M1Z1",
+    "buyer_name": "IndusRetail Networks LLP",
+    "buyer_gstin": "27AABCI8765E1ZD",
+    "po_date": "2026-08-26",
+    "currency": "INR",
+    "subtotal": 788514.8,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 139762.83,
+    "total": 928277.63,
+    "line_items": [
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 33.0,
+        "unit_price": 5499.97,
+        "taxable_value": 181499.01,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 32669.82
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 25.0,
+        "unit_price": 2190.39,
+        "taxable_value": 54759.75,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 9856.75
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 38.0,
+        "unit_price": 226.62,
+        "taxable_value": 8611.56,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1033.39
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 9.0,
+        "unit_price": 12177.2,
+        "taxable_value": 109594.8,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19727.06
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 37.0,
+        "unit_price": 158.21,
+        "taxable_value": 5853.77,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 10.0,
+        "unit_price": 7167.42,
+        "taxable_value": 71674.2,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 12901.36
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 13.0,
+        "unit_price": 271.08,
+        "taxable_value": 3524.04,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 422.88
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 32.0,
+        "unit_price": 2884.67,
+        "taxable_value": 92309.44,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 16615.7
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 5.0,
+        "unit_price": 46.01,
+        "taxable_value": 230.05,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 27.61
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 8.0,
+        "unit_price": 5207.82,
+        "taxable_value": 41662.56,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7499.26
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 4.0,
+        "unit_price": 506.96,
+        "taxable_value": 2027.84,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 101.39
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 17.0,
+        "unit_price": 5583.79,
+        "taxable_value": 94924.43,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17086.4
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 15.0,
+        "unit_price": 8000.01,
+        "taxable_value": 120000.15,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 21600.03
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 36.0,
+        "unit_price": 51.2,
+        "taxable_value": 1843.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 221.18
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0096",
+    "supplier_name": "Malabar Spices & Pantry Supplies",
+    "supplier_gstin": "32AABCM5566R1ZY",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-11-03",
+    "currency": "INR",
+    "subtotal": 3938291.46,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1002091.66,
+    "total": 4940383.12,
+    "line_items": [
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 33.0,
+        "unit_price": 34335.01,
+        "taxable_value": 1133055.33,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 317255.49
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 40.0,
+        "unit_price": 5900.54,
+        "taxable_value": 236021.6,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 42483.89
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 5.0,
+        "unit_price": 5522.18,
+        "taxable_value": 27610.9,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4969.96
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 18.0,
+        "unit_price": 3450.74,
+        "taxable_value": 62113.32,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11180.4
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 4.0,
+        "unit_price": 10568.23,
+        "taxable_value": 42272.92,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 7609.13
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 39.0,
+        "unit_price": 2776.97,
+        "taxable_value": 108301.83,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 19494.33
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 22.0,
+        "unit_price": 36232.11,
+        "taxable_value": 797106.42,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 223189.8
+      },
+      {
+        "description": "Steel Storage Almirah 6ft",
+        "hsn_sac": "9403",
+        "quantity": 17.0,
+        "unit_price": 12634.51,
+        "taxable_value": 214786.67,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 38661.6
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 29.0,
+        "unit_price": 34545.87,
+        "taxable_value": 1001830.23,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 280512.46
+      },
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 34.0,
+        "unit_price": 9270.36,
+        "taxable_value": 315192.24,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 56734.6
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0098",
+    "supplier_name": "Kaveri Precision Tools Pvt Ltd",
+    "supplier_gstin": "29AABCK6789N1ZK",
+    "buyer_name": "Pragati Infra Systems Ltd",
+    "buyer_gstin": "07AABCP2109F1ZW",
+    "po_date": "2026-10-06",
+    "currency": "INR",
+    "subtotal": 1231396.42,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 326562.67,
+    "total": 1557959.09,
+    "line_items": [
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 14.0,
+        "unit_price": 706.3,
+        "taxable_value": 9888.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 1186.58
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 12.0,
+        "unit_price": 2926.16,
+        "taxable_value": 35113.92,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 6320.51
+      },
+      {
+        "description": "Fresh Tea & Pantry Kit",
+        "hsn_sac": "0902",
+        "quantity": 24.0,
+        "unit_price": 180.45,
+        "taxable_value": 4330.8,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 216.54
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 30.0,
+        "unit_price": 36413.98,
+        "taxable_value": 1092419.4,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 305877.43
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 26.0,
+        "unit_price": 50.88,
+        "taxable_value": 1322.88,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 158.75
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 17.0,
+        "unit_price": 230.63,
+        "taxable_value": 3920.71,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 470.49
+      },
+      {
+        "description": "Biometric Attendance Terminal",
+        "hsn_sac": "8471",
+        "quantity": 9.0,
+        "unit_price": 7071.74,
+        "taxable_value": 63645.66,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 11456.22
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 20.0,
+        "unit_price": 224.56,
+        "taxable_value": 4491.2,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 538.94
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 18.0,
+        "unit_price": 170.21,
+        "taxable_value": 3063.78,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 13.0,
+        "unit_price": 518.79,
+        "taxable_value": 6744.27,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 337.21
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 40.0,
+        "unit_price": 161.39,
+        "taxable_value": 6455.6,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-0100",
+    "supplier_name": "Deccan IT Peripherals Pvt Ltd",
+    "supplier_gstin": "36AABCD7890L1Z4",
+    "buyer_name": "BharatTech Enterprises Pvt Ltd",
+    "buyer_gstin": "29AABCB4321D1Z6",
+    "po_date": "2026-05-13",
+    "currency": "INR",
+    "subtotal": 2555824.37,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 661773.21,
+    "total": 3217597.58,
+    "line_items": [
+      {
+        "description": "Executive Workstation Desk",
+        "hsn_sac": "9403",
+        "quantity": 31.0,
+        "unit_price": 9753.02,
+        "taxable_value": 302343.62,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 54421.85
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 25.0,
+        "unit_price": 237.39,
+        "taxable_value": 5934.75,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 712.17
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 24.0,
+        "unit_price": 37471.62,
+        "taxable_value": 899318.88,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 251809.29
+      },
+      {
+        "description": "Cotton Handloom Uniform Shirt",
+        "hsn_sac": "6205",
+        "quantity": 30.0,
+        "unit_price": 496.52,
+        "taxable_value": 14895.6,
+        "tax_rate_percent": 5.0,
+        "tax_amount": 744.78
+      },
+      {
+        "description": "Laser Printer Toner Cartridge",
+        "hsn_sac": "8443",
+        "quantity": 9.0,
+        "unit_price": 3523.08,
+        "taxable_value": 31707.72,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 5707.39
+      },
+      {
+        "description": "A4 Copier Paper Ream (75 GSM)",
+        "hsn_sac": "4802",
+        "quantity": 31.0,
+        "unit_price": 257.46,
+        "taxable_value": 7981.26,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 957.75
+      },
+      {
+        "description": "Printed Training Manuals (Set)",
+        "hsn_sac": "4901",
+        "quantity": 14.0,
+        "unit_price": 140.33,
+        "taxable_value": 1964.62,
+        "tax_rate_percent": 0.0,
+        "tax_amount": 0.0
+      },
+      {
+        "description": "LED Panel Light 36W",
+        "hsn_sac": "9405",
+        "quantity": 1.0,
+        "unit_price": 600.3,
+        "taxable_value": 600.3,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 72.04
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 18.0,
+        "unit_price": 47.48,
+        "taxable_value": 854.64,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 102.56
+      },
+      {
+        "description": "Cat6 Ethernet Cable Box (305m)",
+        "hsn_sac": "8544",
+        "quantity": 19.0,
+        "unit_price": 5020.51,
+        "taxable_value": 95389.69,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 17170.14
+      },
+      {
+        "description": "Split Air Conditioner 1.5 Ton",
+        "hsn_sac": "8415",
+        "quantity": 34.0,
+        "unit_price": 33837.71,
+        "taxable_value": 1150482.14,
+        "tax_rate_percent": 28.0,
+        "tax_amount": 322135.0
+      },
+      {
+        "description": "Office Chairs (Ergonomic Mesh)",
+        "hsn_sac": "9401",
+        "quantity": 14.0,
+        "unit_price": 1853.59,
+        "taxable_value": 25950.26,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 4671.05
+      },
+      {
+        "description": "Thermal Receipt Paper Rolls",
+        "hsn_sac": "4811",
+        "quantity": 15.0,
+        "unit_price": 47.75,
+        "taxable_value": 716.25,
+        "tax_rate_percent": 12.0,
+        "tax_amount": 85.95
+      },
+      {
+        "description": "Whiteboard Magnetic 4x6 ft",
+        "hsn_sac": "9610",
+        "quantity": 6.0,
+        "unit_price": 2947.44,
+        "taxable_value": 17684.64,
+        "tax_rate_percent": 18.0,
+        "tax_amount": 3183.24
+      }
+    ]
+  }
+]

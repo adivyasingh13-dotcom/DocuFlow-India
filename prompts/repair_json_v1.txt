@@ -1,0 +1,39 @@
+Your previous response could not be parsed as valid JSON matching the required invoice extraction schema.
+
+Rewrite ONLY the raw response below into a single valid JSON object matching the schema.
+Rules:
+1. Output ONLY valid JSON — no prose, no markdown fences.
+2. Do NOT invent, calculate, or alter any factual value from the raw text.
+3. Keep "ABSTAIN" verbatim wherever uncertainty was indicated.
+4. Use null for missing keys or absent values.
+5. Ensure all quotes, commas, brackets, and braces are valid JSON.
+
+Schema:
+{
+  "invoice_number": "string|null",
+  "invoice_date": "string|null",
+  "supplier": {"name": "string|null", "gstin": "string|null"},
+  "buyer": {"name": "string|null", "gstin": "string|null"},
+  "po_number": "string|null",
+  "line_items": [
+    {
+      "description": "string",
+      "hsn_sac": "string|null",
+      "quantity": "number|string|null",
+      "unit_price": "number|string|null",
+      "taxable_value": "number|string|null",
+      "tax_rate_percent": "number|string|null",
+      "tax_amount": "number|string|null"
+    }
+  ],
+  "subtotal": "number|string|null",
+  "cgst": "number|string|null",
+  "sgst": "number|string|null",
+  "igst": "number|string|null",
+  "total": "number|string|null",
+  "currency": "string|null",
+  "page_numbers_used": []
+}
+
+Malformed raw output to repair:
+{raw_output}

@@ -1,0 +1,7 @@
+# Optional GPU / serving extras for Linux CUDA hosts (24 GB+ VRAM recommended for BF16)
+# Install alongside requirements.txt
+# For Patram 1.5 BF16 serving via vLLM:
+vllm>=0.6.6
+# For optional 4-bit / 8-bit quantization on lower-VRAM GPUs:
+bitsandbytes>=0.45.0
+torchvision>=0.20.0

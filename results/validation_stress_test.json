@@ -1,0 +1,121 @@
+{
+  "benchmark_type": "VALIDATION_ENGINE_STRESS_TEST_ONLY",
+  "reader_name": "ORACLE_GROUND_TRUTH_NO_MODEL",
+  "model_name": "NONE (Deterministic Engine Fault-Injection Test Only)",
+  "prompt_version": "extract_invoice_v1",
+  "git_commit": "uncommitted",
+  "split": "test",
+  "total_documents": 120,
+  "gpu_info": {
+    "cuda_available": false,
+    "device_name": "CPU_ONLY",
+    "total_vram_gb": 0.0,
+    "torch_version": "2.14.0+cpu"
+  },
+  "metric_a_silent_error_rate": {
+    "numerator": 0,
+    "denominator": 120,
+    "rate": 0.0,
+    "among_auto_approved_numerator": 0,
+    "among_auto_approved_denominator": 50,
+    "rate_among_auto_approved": 0.0
+  },
+  "metric_b_catch_rate": {
+    "numerator": 70,
+    "denominator": 70,
+    "rate": 1.0
+  },
+  "metric_c_field_accuracy": {
+    "invoice_number": {
+      "correct": 120,
+      "total": 120,
+      "accuracy": 1.0
+    },
+    "invoice_date": {
+      "correct": 120,
+      "total": 120,
+      "accuracy": 1.0
+    },
+    "supplier_name": {
+      "correct": 120,
+      "total": 120,
+      "accuracy": 1.0
+    },
+    "supplier_gstin": {
+      "correct": 120,
+      "total": 120,
+      "accuracy": 1.0
+    },
+    "po_number": {
+      "correct": 120,
+      "total": 120,
+      "accuracy": 1.0
+    },
+    "item_descriptions": {
+      "correct": 922,
+      "total": 922,
+      "accuracy": 1.0
+    },
+    "quantities": {
+      "correct": 922,
+      "total": 922,
+      "accuracy": 1.0
+    },
+    "unit_prices": {
+      "correct": 922,
+      "total": 922,
+      "accuracy": 1.0
+    },
+    "taxable_values": {
+      "correct": 922,
+      "total": 922,
+      "accuracy": 1.0
+    },
+    "tax_amounts": {
+      "correct": 922,
+      "total": 922,
+      "accuracy": 1.0
+    },
+    "total": {
+      "correct": 116,
+      "total": 116,
+      "accuracy": 1.0
+    }
+  },
+  "metric_d_abstention": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "metric_e_po_matching": {
+    "tp": 17,
+    "fp": 12,
+    "fn": 0,
+    "precision": 0.5862,
+    "recall": 1.0
+  },
+  "metric_f_review_load": {
+    "needs_review": 70,
+    "auto_approved": 50,
+    "extraction_failed": 0,
+    "denominator": 120,
+    "rate": 0.5833
+  },
+  "metric_g_performance": {
+    "total_seconds": 0.2196,
+    "total_pages": 120,
+    "seconds_per_page": 0.0018
+  },
+  "metric_h_baseline_comparison": {
+    "baseline_auto_approved": 120,
+    "baseline_silent_errors": 70,
+    "baseline_silent_error_rate": 0.5833,
+    "docuflow_auto_approved": 50,
+    "docuflow_silent_errors": 0,
+    "docuflow_silent_error_rate": 0.0,
+    "silent_errors_prevented": 70
+  },
+  "failures": []
+}

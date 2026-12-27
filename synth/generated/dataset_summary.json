@@ -1,0 +1,73 @@
+{
+  "seed": 20261228,
+  "dev_seed": 20261228,
+  "test_seed": 20262228,
+  "total_documents": 220,
+  "synthetic_only": true,
+  "splits": {
+    "dev": {
+      "split": "dev",
+      "count": 100,
+      "po_count": 66,
+      "error_distribution": {
+        "duplicate_invoice": 4,
+        "future_date": 4,
+        "grand_total_error": 4,
+        "invalid_gst_rate": 4,
+        "invalid_gstin": 4,
+        "line_total_error": 4,
+        "missing_po": 4,
+        "missing_required_field": 3,
+        "none": 42,
+        "po_price_mismatch": 4,
+        "po_quantity_mismatch": 4,
+        "po_supplier_gstin_mismatch": 4,
+        "po_total_mismatch": 4,
+        "subtotal_error": 4,
+        "tax_error": 4,
+        "unreadable_field": 3
+      },
+      "degradation_distribution": {
+        "blur": 14,
+        "clean": 25,
+        "cropped": 11,
+        "jpeg_low": 14,
+        "low_res": 12,
+        "rotate": 11,
+        "stamp": 13
+      }
+    },
+    "test": {
+      "split": "test",
+      "count": 120,
+      "po_count": 80,
+      "error_distribution": {
+        "duplicate_invoice": 5,
+        "future_date": 5,
+        "grand_total_error": 5,
+        "invalid_gst_rate": 5,
+        "invalid_gstin": 5,
+        "line_total_error": 5,
+        "missing_po": 5,
+        "missing_required_field": 4,
+        "none": 50,
+        "po_price_mismatch": 4,
+        "po_quantity_mismatch": 5,
+        "po_supplier_gstin_mismatch": 4,
+        "po_total_mismatch": 4,
+        "subtotal_error": 5,
+        "tax_error": 5,
+        "unreadable_field": 4
+      },
+      "degradation_distribution": {
+        "blur": 18,
+        "clean": 27,
+        "cropped": 14,
+        "jpeg_low": 17,
+        "low_res": 16,
+        "rotate": 14,
+        "stamp": 14
+      }
+    }
+  }
+}
