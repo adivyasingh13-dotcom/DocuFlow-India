@@ -61,11 +61,11 @@ from docuflow.storage.repository import (
     list_purchase_orders,
     log_audit_event,
 )
-from docuflow.storage.seed_demo import (
+from docuflow.storage.demo_loader import (
     DEMO_READER_NAME,
     load_demo_verification_batch,
-    seed_demo_pos,
 )
+from docuflow.storage.seed_demo import seed_demo_pos
 
 settings = get_settings()
 init_db()
