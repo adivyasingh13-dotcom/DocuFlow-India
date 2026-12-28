@@ -47,7 +47,7 @@ def po_record_to_dict(po: PurchaseOrderRecord) -> dict[str, Any]:
                 "tax_rate_percent": li.tax_rate_percent,
                 "tax_amount": li.tax_amount,
             }
-            for li in po.line_items
+            for li in sorted(po.line_items, key=lambda x: x.id or 0)
         ],
     }
 

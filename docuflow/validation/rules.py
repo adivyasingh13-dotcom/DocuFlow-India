@@ -190,14 +190,33 @@ def match_invoice_to_po(
     used_po_indices: set[int] = set()
 
     for inv_idx, inv_item in enumerate(inv_items):
-        # Match by best description similarity among unused PO lines
+        # Match by best description similarity among unused PO lines, breaking ties by
+        # quantity/unit_price/taxable_value proximity so duplicate descriptions pair cleanly.
         best_po_idx: int | None = None
+        best_score: tuple[float, int, int, int] = (-1.0, -1, -1, -1)
         best_sim = -1.0
         for p_idx, po_item in enumerate(po_items):
             if p_idx in used_po_indices:
                 continue
             sim = _desc_similarity(inv_item.description, str(po_item.get("description", "")))
-            if sim > best_sim:
+            qty_ok = int(
+                inv_item.quantity is not None
+                and po_item.get("quantity") is not None
+                and abs(inv_item.quantity - float(po_item["quantity"])) <= 1e-6
+            )
+            price_ok = int(
+                inv_item.unit_price is not None
+                and po_item.get("unit_price") is not None
+                and abs(inv_item.unit_price - float(po_item["unit_price"])) <= 0.01
+            )
+            taxable_ok = int(
+                inv_item.taxable_value is not None
+                and po_item.get("taxable_value") is not None
+                and abs(inv_item.taxable_value - float(po_item["taxable_value"])) <= 0.01
+            )
+            score = (round(sim, 4), qty_ok + price_ok + taxable_ok, qty_ok, price_ok)
+            if score > best_score:
+                best_score = score
                 best_sim = sim
                 best_po_idx = p_idx
 

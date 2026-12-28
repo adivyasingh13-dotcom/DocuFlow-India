@@ -15,7 +15,9 @@ Pages:
 
 from __future__ import annotations
 
+import importlib.util
 import json
+import os
 import sys
 from pathlib import Path
 from typing import Any
@@ -30,6 +32,14 @@ import streamlit as st
 from PIL import Image
 from sqlalchemy import select
 from sqlalchemy.orm import joinedload
+
+# Bridge Streamlit Cloud secrets into environment variables before loading settings
+try:
+    for _key in ("DOCUFLOW_READER", "VLLM_BASE_URL", "VLLM_API_KEY", "PATRAM_MODEL_ID", "HF_TOKEN"):
+        if _key in st.secrets and _key not in os.environ:
+            os.environ[_key] = str(st.secrets[_key])
+except Exception:
+    pass
 
 from docuflow.config import get_settings
 from docuflow.models.patram_client import ReaderUnavailableError, build_reader
@@ -51,10 +61,22 @@ from docuflow.storage.repository import (
     list_purchase_orders,
     log_audit_event,
 )
-from docuflow.storage.seed_demo import seed_demo_pos
+from docuflow.storage.seed_demo import (
+    DEMO_READER_NAME,
+    load_demo_verification_batch,
+    seed_demo_pos,
+)
 
 settings = get_settings()
 init_db()
+
+
+def _has_local_torch() -> bool:
+    return importlib.util.find_spec("torch") is not None
+
+
+def _is_live_reader_ready() -> bool:
+    return settings.reader_type == "vllm" or (settings.reader_type == "transformers" and _has_local_torch())
 
 st.set_page_config(
     page_title="DocuFlow India — Zero Silent Errors",
@@ -148,6 +170,13 @@ def _show_doc_preview(doc_id: str) -> None:
         if rec is None:
             st.info("Document record not found.")
             return
+        if rec.reader_name == DEMO_READER_NAME or not rec.stored_filename:
+            st.info(
+                "**Interactive Demo Record (NO AI Model):** Loaded from `synth/generated/dev/` "
+                "ground-truth JSON and verified live through the real normaliser, **R1–R13** engine, "
+                "and PO matcher. No raster image is stored on disk for this record."
+            )
+            return
         file_path = (settings.upload_dir / rec.stored_filename).resolve()
         if not file_path.exists():
             st.info("Stored document file is not present on disk.")
@@ -187,6 +216,19 @@ with st.sidebar:
     st.divider()
     st.caption(f"Reader: `{settings.reader_type}`")
     st.caption(f"Model: `{settings.patram_model_id}`")
+    if settings.reader_type == "vllm":
+        st.success("AI Backend: vLLM Connected", icon="🟢")
+    elif _has_local_torch():
+        st.success("AI Backend: Local Torch Ready", icon="🟢")
+    else:
+        st.warning("AI Backend: Fail-Safe (No GPU)", icon="⚠️")
+
+    if st.button("Load Interactive Demo (10 Docs)", type="primary", use_container_width=True):
+        d_added, p_added = load_demo_verification_batch()
+        st.success(f"Loaded {d_added} demo invoice(s) & {p_added} PO(s).")
+        st.rerun()
+    st.caption("Demo feeds synthetic JSON through real R1–R13 & PO matching (**no AI model**).")
+
     if st.button("Seed Sample POs", use_container_width=True):
         added = seed_demo_pos()
         st.success(f"Added {added} synthetic PO(s).")
@@ -238,6 +280,13 @@ if page == "Dashboard":
             "deterministic validation-engine stress test and GPU reproduction instructions."
         )
 
+    if any(d.get("reader_name") == DEMO_READER_NAME for d in docs):
+        st.warning(
+            "**Transparency Notice:** One or more records below came from `GROUND_TRUTH_DEMO_NO_MODEL` "
+            "(synthetic ground-truth JSON from `synth/generated/dev/` run through the real R1–R13 "
+            "validation and PO-matching engine). They do **not** represent Patram 1.5 visual extraction."
+        )
+
     st.subheader("Recent Activity")
     if docs:
         df = pd.DataFrame(
@@ -257,7 +306,15 @@ if page == "Dashboard":
         )
         st.dataframe(df, use_container_width=True, hide_index=True)
     else:
-        st.info("No documents processed yet. Go to **Upload Documents** or seed sample POs in the sidebar.")
+        st.info(
+            "No documents processed yet! Click below to load **10 curated synthetic Indian GST invoices** "
+            "(clean approvals + planted R1/R2/R4/R5/R8/R10/R11/R12/R13 & PO mismatches) through the "
+            "**real deterministic verification engine** — zero GPU required."
+        )
+        if st.button("Load Interactive Demo (10 Invoices — Validation Engine Only)", type="primary"):
+            d_added, p_added = load_demo_verification_batch()
+            st.success(f"Loaded {d_added} demo invoice(s) and {p_added} PO(s).")
+            st.rerun()
 
 
 # ---------------------------------------------------------------------------
@@ -300,6 +357,14 @@ elif page == "Upload Documents":
                         st.error(
                             f"{uf.name} → {res.status.value}: {res.error_message or 'See Processing Results.'}"
                         )
+                        if not _is_live_reader_ready():
+                            st.info(
+                                "**Fail-Safe Verified (Zero Silent Errors):** Your file passed magic-byte "
+                                "security validation and was safely logged as `EXTRACTION_FAILED` because no "
+                                "`bharatgenai/Patram1.5-7B` GPU backend is connected to this CPU-only Streamlit host. "
+                                "See **Processing Results** to preview the uploaded document, or click "
+                                "**Load Interactive Demo (10 Docs)** in the sidebar to test the full R1–R13 & PO matching flow."
+                            )
                 except IngestionError as exc:
                     st.error(f"{uf.name} rejected: {exc}")
                 except ReaderUnavailableError as exc:
@@ -308,6 +373,13 @@ elif page == "Upload Documents":
                     db.close()
 
     st.divider()
+    if not _is_live_reader_ready():
+        st.warning(
+            "**No GPU backend connected on this host.** Uploading your own PDF/image safely verifies "
+            "the file and logs `EXTRACTION_FAILED` (never silently approving). To enable **live Patram 1.5 "
+            "extraction**, run `notebooks/patram15_colab.ipynb` on a GPU host and set `DOCUFLOW_READER=\"vllm\"` "
+            "and `VLLM_BASE_URL` in Streamlit Secrets."
+        )
     st.caption(
         "Note: Live document reading requires `bharatgenai/Patram1.5-7B` running via `TransformersReader` "
         "(CUDA GPU, ~18–24 GB VRAM for BF16 or 4-bit quantized) or `VLLMReader` (`VLLM_BASE_URL`). "
@@ -699,6 +771,18 @@ elif page == "Analytics":
             _kpi_card("PO Match Precision/Recall", f"{(me['precision'] or 0)*100:.1f}% / {(me['recall'] or 0)*100:.1f}%")
         with c4:
             _kpi_card("Baseline Silent Errors", f"{mh['baseline_silent_errors']} / {stress['total_documents']}")
+        st.bar_chart(
+            pd.DataFrame(
+                {"Silent Errors (120 Held-Out Test Docs)": [mh["baseline_silent_errors"], mh["docuflow_silent_errors"]]},
+                index=["Blind Auto-Approve Baseline", "DocuFlow Engine (R1–R13 + PO)"],
+            )
+        )
+        perf = stress.get("metric_g_performance") or {}
+        if perf.get("seconds_per_page") is not None:
+            st.caption(
+                f"Deterministic CPU engine throughput: **{perf['seconds_per_page']:.4f} s/page** "
+                f"({perf.get('total_seconds', 0):.4f}s total for {perf.get('total_pages', 120)} docs)."
+            )
     else:
         st.info("Run `make eval-oracle` to generate the deterministic validation-engine stress test report.")
 
