@@ -156,9 +156,16 @@ class TransformersReader(DocumentReader):
                     bnb_4bit_compute_dtype=compute_dtype,
                     bnb_4bit_use_double_quant=True,
                     bnb_4bit_quant_type="nf4",
+                    # Keep vision encoder, multimodal projector, and lm_head unquantized
+                    # to preserve OCR precision and avoid bitsandbytes Byte/LayerNorm errors.
+                    llm_int8_skip_modules=["vision_tower", "projector", "lm_head"],
                 )
             else:
-                kwargs["quantization_config"] = BitsAndBytesConfig(load_in_8bit=True)
+                kwargs["quantization_config"] = BitsAndBytesConfig(
+                    load_in_8bit=True,
+                    llm_int8_skip_modules=["vision_tower", "projector", "lm_head"],
+                )
+            kwargs["torch_dtype"] = compute_dtype
         else:
             kwargs["torch_dtype"] = self._resolve_torch_dtype()
 
