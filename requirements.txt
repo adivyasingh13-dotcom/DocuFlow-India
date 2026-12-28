@@ -13,7 +13,8 @@ requests==2.34.2
 pillow==12.3.0
 pypdfium2>=4.30.0
 pymupdf==2.0
-numpy==2.5.1
+numpy>=2.0.0,<2.5.0; python_version < "3.12"
+numpy==2.5.1; python_version >= "3.12"
 
 # Frontend & Visualization
 streamlit==1.63.0

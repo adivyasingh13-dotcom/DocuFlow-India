@@ -1,0 +1,12 @@
+# Minimal dependencies for the DocuFlow India Streamlit Cloud UI (Python 3.11+).
+# Full dev/API and GPU/model runtime dependencies live in the root
+# requirements.txt and requirements-gpu.txt files.
+streamlit>=1.38.0,<2.0.0
+pandas>=2.2.0,<4.0.0
+pillow>=10.4.0,<13.0.0
+pypdfium2>=4.30.0
+SQLAlchemy>=2.0.30,<3.0.0
+pydantic>=2.7.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+PyYAML>=6.0.1,<7.0.0
+httpx>=0.27.0,<1.0.0
