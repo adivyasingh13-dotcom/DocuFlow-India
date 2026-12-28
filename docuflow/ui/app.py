@@ -367,8 +367,17 @@ elif page == "Upload Documents":
                             )
                 except IngestionError as exc:
                     st.error(f"{uf.name} rejected: {exc}")
-                except ReaderUnavailableError as exc:
-                    st.error(f"Patram 1.5 reader unavailable in this environment: {exc}")
+                except (ReaderUnavailableError, ModuleNotFoundError) as exc:
+                    st.error(
+                        f"{uf.name} → EXTRACTION_FAILED: Patram 1.5 backend unavailable in this "
+                        f"environment (no GPU / PyTorch runtime). Zero silent approval performed. ({exc})"
+                    )
+                    if not _is_live_reader_ready():
+                        st.info(
+                            "**Fail-Safe Verified (Zero Silent Errors):** Connect a live GPU backend "
+                            "via `DOCUFLOW_READER=\"vllm\"` and `VLLM_BASE_URL` in Streamlit Secrets, "
+                            "or click **Load Interactive Demo (10 Docs)** in the sidebar."
+                        )
                 finally:
                     db.close()
 
