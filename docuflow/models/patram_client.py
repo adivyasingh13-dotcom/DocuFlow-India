@@ -145,10 +145,15 @@ class TransformersReader(DocumentReader):
                 raise ReaderUnavailableError(
                     "bitsandbytes quantization requested, but BitsAndBytesConfig is unavailable."
                 ) from exc
+            compute_dtype = (
+                torch.bfloat16
+                if (torch.cuda.is_available() and torch.cuda.is_bf16_supported())
+                else torch.float16
+            )
             if self.quantization == "4bit":
                 kwargs["quantization_config"] = BitsAndBytesConfig(
                     load_in_4bit=True,
-                    bnb_4bit_compute_dtype=torch.bfloat16,
+                    bnb_4bit_compute_dtype=compute_dtype,
                     bnb_4bit_use_double_quant=True,
                     bnb_4bit_quant_type="nf4",
                 )
@@ -210,11 +215,35 @@ class TransformersReader(DocumentReader):
         inputs = self._processor(**proc_kwargs)
         model_device = getattr(self._model, "device", None)
         model_dtype = getattr(self._model, "dtype", None)
+        # Quantized models (bitsandbytes 4-bit/8-bit) often report model.dtype == torch.uint8 ("Byte").
+        # Never cast floating-point vision tensors (patches) to an integer dtype!
+        target_dtype = (
+            model_dtype
+            if (model_dtype is not None and getattr(model_dtype, "is_floating_point", False))
+            else None
+        )
+        if target_dtype is None:
+            for mod in (getattr(getattr(self._model, "model", None), "vision_tower", None), self._model):
+                if mod is None:
+                    continue
+                for param in mod.parameters():
+                    if param.is_floating_point():
+                        target_dtype = param.dtype
+                        break
+                if target_dtype is not None:
+                    break
+        if target_dtype is None and self.quantization in {"4bit", "8bit"}:
+            target_dtype = (
+                torch.bfloat16
+                if (torch.cuda.is_available() and torch.cuda.is_bf16_supported())
+                else torch.float16
+            )
+
         moved: dict[str, Any] = {}
         for k, v in inputs.items():
             if hasattr(v, "to"):
-                if model_device is not None and v.is_floating_point() and model_dtype is not None:
-                    moved[k] = v.to(device=model_device, dtype=model_dtype)
+                if model_device is not None and v.is_floating_point() and target_dtype is not None:
+                    moved[k] = v.to(device=model_device, dtype=target_dtype)
                 elif model_device is not None:
                     moved[k] = v.to(device=model_device)
                 else:
