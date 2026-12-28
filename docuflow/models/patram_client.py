@@ -120,7 +120,10 @@ class TransformersReader(DocumentReader):
             from transformers import AutoModelForImageTextToText, AutoProcessor
         except ImportError as exc:
             raise ReaderUnavailableError(
-                "PyTorch / Transformers not installed. Run `make install` first."
+                "PyTorch / Transformers are not installed in this environment. "
+                "Local Patram 1.5 inference requires a CUDA GPU host with the full "
+                "requirements installed, or set DOCUFLOW_READER=vllm and VLLM_BASE_URL "
+                "to connect to a running Patram 1.5 vLLM server."
             ) from exc
 
         if not torch.cuda.is_available() and self.quantization in {"4bit", "8bit"}:
@@ -181,9 +184,8 @@ class TransformersReader(DocumentReader):
             ) from exc
 
     def read_pages(self, images: list[Image.Image], prompt: str) -> ReaderResponse:
-        import torch
-
         self._load()
+        import torch
         t0 = time.perf_counter()
 
         content: list[dict[str, Any]] = []
